@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Ventilador de Escritorio — Promo</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:#f8fafc;color:#1e293b}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;background:linear-gradient(135deg,#e0f2fe,#f0f9ff,#e0f2fe)}
+.hero h1{font-size:clamp(2.5rem,6vw,4rem);font-weight:800;color:#0284c7;margin-bottom:.5rem}
+.hero p{color:#64748b;font-size:1.2rem;margin:1rem 0 2rem;max-width:600px}
+.hero .price{font-size:2.5rem;font-weight:800;color:#0f172a}
+.hero .price span{font-size:1rem;color:#64748b;font-weight:400}
+.hero .badge{display:inline-block;background:#0284c7;color:#fff;padding:.4rem 1.2rem;border-radius:50px;font-weight:600;font-size:.8rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:1rem}
+.btn-primary{display:inline-block;background:#0284c7;color:#fff;padding:1rem 2.5rem;border-radius:50px;font-weight:700;font-size:1.1rem;text-decoration:none;transition:.3s}
+.btn-primary:hover{background:#0369a1;transform:translateY(-2px)}
+.btn-secondary{display:inline-block;background:transparent;color:#1e293b;padding:1rem 2.5rem;border-radius:50px;font-weight:600;font-size:1.1rem;text-decoration:none;border:2px solid #cbd5e1;transition:.3s;margin-left:1rem}
+.btn-secondary:hover{border-color:#0284c7}
+.hero-btns{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+.video-section{padding:5rem 2rem;text-align:center;background:#fff}
+.video-section h2{font-size:2rem;margin-bottom:.5rem}
+.video-section p{color:#64748b;margin-bottom:2rem}
+.video-wrapper{max-width:800px;margin:0 auto;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.1)}
+.video-wrapper video{width:100%;display:block}
+.gallery{padding:5rem 2rem;text-align:center;background:#f8fafc}
+.gallery h2{font-size:2rem;margin-bottom:.5rem}
+.gallery p{color:#64748b;margin-bottom:2rem}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;max-width:1100px;margin:0 auto}
+.gallery-grid img{width:100%;border-radius:12px;border:1px solid #e2e8f0;transition:.3s;cursor:pointer}
+.gallery-grid img:hover{transform:scale(1.02);box-shadow:0 4px 20px rgba(0,0,0,.1)}
+.specs{padding:5rem 2rem;background:#fff}
+.specs h2{text-align:center;font-size:2rem;margin-bottom:3rem}
+.specs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;max-width:1000px;margin:0 auto}
+.spec-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:2rem;text-align:center;transition:.3s}
+.spec-card:hover{border-color:#0284c7;transform:translateY(-4px)}
+.spec-card .icon{font-size:2.5rem;margin-bottom:1rem}
+.spec-card h3{color:#0284c7;margin-bottom:.5rem}
+.spec-card p{color:#64748b}
+.order-section{padding:5rem 2rem;text-align:center;background:#f0f9ff}
+.order-section h2{font-size:2rem;margin-bottom:1rem}
+.order-section p{color:#64748b;max-width:600px;margin:0 auto 2rem}
+.order-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;max-width:700px;margin:2rem auto}
+.order-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:1.2rem}
+.order-card h4{color:#64748b;font-size:.8rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:.5rem}
+.order-card p{color:#0f172a;font-size:1.1rem;font-weight:600}
+footer{padding:2rem;text-align:center;color:#94a3b8;border-top:1px solid #e2e8f0}
+@media(max-width:600px){.hero-btns{flex-direction:column;align-items:center}.btn-secondary{margin-left:0}}
+</style></head>
+<body>
+<section class="hero">
+<div><span class="badge">⚡ Nuevo Producto</span>
+<h1>Ventilador de Escritorio</h1>
+<p>Compacto · Silencioso · 3 Velocidades<br>El ventilador perfecto para tu hogar u oficina</p>
+<div class="price">$3.50 USD <span>por pieza</span></div>
+<div class="hero-btns">
+<a href="#video" class="btn-primary">🎬 Ver Video</a>
+<a href="#galeria" class="btn-secondary">📸 Galería</a>
+</div></div>
+</section>
+<section class="video-section" id="video">
+<h2>🎬 Video del Producto</h2>
+<p>Mirá el Ventilador en acción</p>
+<div class="video-wrapper">
+<video controls poster="ventilador_1_front.png">
+<source src="ventilador_video.mp4" type="video/mp4">
+Tu navegador no soporta video.</video></div>
+</section>
+<section class="gallery" id="galeria">
+<h2>📸 Galería</h2>
+<p>Vistas del Ventilador de Escritorio</p>
+<div class="gallery-grid">
+<img src="ventilador_1_front.png" alt="Ventilador frente" loading="lazy">
+<img src="ventilador_2_side.png" alt="Ventilador lateral" loading="lazy">
+<img src="ventilador_3_dynamic.png" alt="Ventilador dinámico" loading="lazy">
+</div>
+</section>
+<section class="specs">
+<h2>⚙️ Especificaciones</h2>
+<div class="specs-grid">
+<div class="spec-card"><div class="icon">🌀</div><h3>3 Velocidades</h3><p>Ajuste de velocidad para máxima comodidad, desde brisa suave hasta ventilación potente</p></div>
+<div class="spec-card"><div class="icon">🔇</div><h3>Silencioso</h3><p>Motor de bajo ruido ideal para oficina, dormitorio o estudio</p></div>
+<div class="spec-card"><div class="icon">🪟</div><h3>Compacto</h3><p>Diseño de escritorio que ocupa mínimo espacio, fácil de transportar</p></div>
+<div class="spec-card"><div class="icon">🔒</div><h3>Seguro</h3><p>Rejilla de protección metálica, base antideslizante, certificado de seguridad</p></div>
+</div>
+</section>
+<section class="order-section">
+<h2>📦 Información del Pedido</h2>
+<p>Producto disponible próximamente en nuestros centros de distribución</p>
+<div class="order-details">
+<div class="order-card"><h4>SKU</h4><p>abc4567</p></div>
+<div class="order-card"><h4>UPC</h4><p>ee334ded</p></div>
+<div class="order-card"><h4>Cantidad</h4><p>4,000 unidades</p></div>
+<div class="order-card"><h4>Folio OC</h4><p>N/A</p></div>
+<div class="order-card"><h4>Proveedor</h4><p>ANJI ZHONGYUAN</p></div>
+<div class="order-card"><h4>Status</h4><p>OC Creada 🟢</p></div>
+</div>
+</section>
+<footer><p>Ventilador de Escritorio &copy; 2026 &mdash; Importaciones SS</p></footer>
+</body></html>
